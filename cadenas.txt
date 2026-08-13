@@ -1,0 +1,7 @@
+ababbab
+abb
+aabb
+abab
+bbbb
+aba
+babbc
