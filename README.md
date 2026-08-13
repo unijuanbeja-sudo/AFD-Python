@@ -13,9 +13,9 @@ El programa determina si cada cadena es aceptada o rechazada por el AFD configur
 
 ## Integrantes
 
-* Nombre del integrante 1
-* Nombre del integrante 2
-* Nombre del integrante 3
+* Juan Bejarano
+* Alejandro Poveda
+* Sebastian Chaux
 
 ## Archivos del proyecto
 
